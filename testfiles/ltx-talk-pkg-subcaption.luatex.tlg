@@ -1,0 +1,901 @@
+This is a generated file for the l3build validation system.
+Don't change this file in any respect.
+Package caption Warning: The option `hypcap=true' will be ignored for this
+(caption)                particular \caption on input line ....
+See the caption package documentation for explanation.
+Underfull \hbox (badness 10000) in paragraph at lines ...
+[]\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 Fig-
+\hbox(7.56645+2.2557)x20.84882, direction TLT
+.\localpar
+..\localinterlinepenalty=0
+..\localbrokenpenalty=0
+..\localleftbox=null
+..\localrightbox=null
+.\hbox(0.0+0.0)x0.0, direction TLT
+.\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 F
+.\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 i
+.\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 g
+.\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 -
+.\discretionary (penalty 50)
+.\glue(\rightskip) 0.0
+Underfull \hbox (badness 10000) in paragraph at lines ...
+\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 ure:
+\hbox(5.04794+0.12045)x20.84882, direction TLT
+.\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 u
+.\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 r
+.\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 e
+.\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 :
+.\glue(\rightskip) 0.0
+Underfull \hbox (badness 10000) in paragraph at lines ...
+[]\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 A
+\hbox(7.5993+0.0)x20.84882, direction TLT
+.\hbox(0.0+0.0)x0.0, direction TLT
+..\hbox(0.0+0.0)x0.0, shifted -13.6, direction TLT
+...\pdfdest name{figure.1.slide.1} xyz
+...\pdfdest name{figure.1.slide.1} xyz
+...\penalty 10000
+.\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 A
+.\glue(\rightskip) 0.0
+Package caption Warning: The option `hypcap=true' will be ignored for this
+(caption)                particular \caption on input line ....
+See the caption package documentation for explanation.
+Package caption Warning: The option `hypcap=true' will be ignored for this
+(caption)                particular \caption on input line ....
+See the caption package documentation for explanation.
+LaTeX Font Info:    Trying to load font information for TU+lmr-base on input line ....
+(../tulmr-base.fd
+File: tulmr-base.fd ....-..-.. v... LaTeX font definitions for Latin Modern in base mode
+)
+Completed box being shipped out [1]
+\vbox(206.56702+0.0)x405.10403, direction TLT
+.\hbox(0.0+0.0)x0.0, direction TLT
+.\hbox(0.0+0.0)x0.0, direction TLT
+..\kern-72.26999
+..\vbox(0.0+0.0)x0.0, glue set 72.26999fil, direction TLT
+...\kern-72.26999
+...\pdfliteral page <lua data reference ...>
+...\pdflinkstate -3
+...\hbox(0.0+0.0)x0.0, direction TLT
+....\latelua0{ltx.__pdf.backend_ThisPage_gpush(tex.count["g_shipout_readonly_int"])}
+....\glue 0.0 plus 1.0fil minus 1.0fil
+...\glue 0.0 plus 1.0fil minus 1.0fil
+.\vbox(0.0+0.0)x0.0, glue set 78.96426fil, direction TLT
+..\kern0.0
+..\kern-77.96053
+..\kern-1.00374
+..\hbox(0.0+0.0)x0.0, glue set 44.82098fil, direction TLT
+...\kern0.0
+...\kern-43.81725
+...\kern-1.00374
+...\pdfdest name{page.1} xyz
+...\pdfdest name{page.1} xyz
+...\penalty 10000
+...\glue 0.0 plus 1.0fil minus 1.0fil
+..\glue 0.0 plus 1.0fil minus 1.0fil
+.\glue(\lineskip) 0.0
+.\vbox(206.56702+0.0)x405.10403, direction TLT
+..\glue -77.96053
+..\vbox(284.52754+0.0)x448.92128, shifted -43.81725, direction TLT
+...\vbox(28.45274+0.0)x448.92128, glue set 18.28635fil, direction TLT
+....\glue 0.0 plus 1.0fil
+....\pdflinkstate 1
+....\hbox(10.1664+14.2608)x448.92128, direction TLT
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
+.....\pdfcolorstack 0 push {0 g 0 G}
+.....\hbox(10.1664+14.2608)x448.92128, direction TLT
+......\glue -28.45274
+......\glue 28.45274
+......\vbox(10.1664+14.2608)x448.92128, direction TLT
+.......\pdfcolorstack 0 push {0.2 0.2 0.7 rg 0.2 0.2 0.7 RG}
+.......\glue(\parskip) 0.0
+.......\glue(\parskip) 0.0
+.......\hbox(10.1664+14.2608)x448.92128, direction TLT
+........\localpar
+.........\localinterlinepenalty=0
+.........\localbrokenpenalty=0
+.........\localleftbox=null
+.........\localrightbox=null
+........\vbox(10.1664+14.2608)x448.92128, direction TLT
+.........\glue 0.0
+.........\glue 0.0
+.........\hbox(10.1664+2.2608)x448.92128, direction TLT
+..........\vbox(10.1664+2.2608)x448.92128, direction TLT
+...........\hbox(10.1664+2.2608)x448.92128, glue set 400.1485fil, direction TLT
+............\localpar
+.............\localinterlinepenalty=0
+.............\localbrokenpenalty=0
+.............\localleftbox=null
+.............\localrightbox=null
+............\hbox(0.0+0.0)x0.0, direction TLT
+............\pdfliteral page <lua data reference ...>
+............\pdfliteral page <lua data reference ...>
+............\TU/NewCMSans10-Regular.otf(0)/b/n/14.4 C
+............\TU/NewCMSans10-Regular.otf(0)/b/n/14.4 a
+............\TU/NewCMSans10-Regular.otf(0)/b/n/14.4 p
+............\discretionary (penalty 50)
+.............< \TU/NewCMSans10-Regular.otf(0)/b/n/14.4 -
+............\TU/NewCMSans10-Regular.otf(0)/b/n/14.4 t
+............\TU/NewCMSans10-Regular.otf(0)/b/n/14.4 i
+............\TU/NewCMSans10-Regular.otf(0)/b/n/14.4 o
+............\TU/NewCMSans10-Regular.otf(0)/b/n/14.4 n
+............\penalty 10000
+............\glue(\parfillskip) 0.0 plus 1.0fil
+............\glue(\rightskip) 0.0
+.........\glue 12.0 plus 4.0 minus 4.0
+.........\glue 0.0
+........\penalty 10000
+........\glue(\parfillskip) 0.0 plus 1.0fil
+........\glue(\rightskip) 0.0
+.......\pdfliteral page <lua data reference ...>
+.......\pdfliteral page <lua data reference ...>
+.......\pdfcolorstack 0 pop
+......\glue 0.0
+......\glue 0.0 plus 1.0fil
+.....\pdfcolorstack 0 pop
+....\pdfliteral page <lua data reference ...>
+....\pdfliteral page <lua data reference ...>
+....\pdflinkstate 0
+...\glue 5.69054
+...\glue(\lineskip) 0.0
+...\vbox(233.31262+0.0)x448.92128, direction TLT
+....\pdfcolorstack 0 push {0 g 0 G}
+....\pdfdest name{Doc-Start} xyz
+....\pdfdest name{Doc-Start} xyz
+....\glue(\topskip) 0.0
+....\vbox(233.31262+0.0)x448.92128, direction TLT
+.....\glue 0.0 plus 0.5fil
+.....\hbox(233.31262+0.0)x448.92128, direction TLT
+......\vbox(233.31262+0.0)x448.92128, glue set 145.11954fil, direction TLT
+.......\glue 0.0 plus 0.5fil
+.......\hbox(46.83405+41.35904)x448.92128, direction TLT
+........\localpar
+.........\localinterlinepenalty=0
+.........\localbrokenpenalty=0
+.........\localleftbox=null
+.........\localrightbox=null
+........\hbox(0.0+0.0)x0.0, direction TLT
+........\vbox(46.83405+41.35904)x448.92128, direction TLT
+.........\hbox(7.85115+62.48692)x448.92128, glue set 178.60204fil, direction TLT
+..........\localpar
+...........\localinterlinepenalty=0
+...........\localbrokenpenalty=0
+...........\localleftbox=null
+...........\localrightbox=null
+..........\hbox(0.0+0.0)x0.0, direction TLT
+..........\vbox(7.85115+62.48692)x20.84882, direction TLT
+...........\hbox(7.7307+0.12045)x20.84882, direction TLT
+............\glue(\leftskip) 0.0 plus 1.0fil
+............\localpar
+.............\localinterlinepenalty=0
+.............\localbrokenpenalty=0
+.............\localleftbox=null
+.............\localrightbox=null
+............\hbox(0.0+0.0)x0.0, direction TLT
+............\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 C
+............\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 A
+............\kern-0.90884 (font)
+............\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 T
+............\penalty 10000
+............\glue(\parfillskip) 0.0
+............\glue(\rightskip) 0.0 plus 1.0fil
+...........\rule(0.0+0.0)x*
+...........\vbox(0.0+62.48692)x20.84882, direction TLT
+............\write1{\@writefile{lof}{\protect \contentsline {figure}{\protect \numberline {1}{\ignorespaces A cat}}{\thepage }{figure.1}\protected@file@percent }}
+............\pdfcolorstack 0 push {0 g 0 G}
+............\glue 7.0
+............\glue(\parskip) 0.0
+............\glue(\parskip) 0.0
+............\hbox(7.56645+2.2557)x20.84882, direction TLT
+.............\localpar
+..............\localinterlinepenalty=0
+..............\localbrokenpenalty=0
+..............\localleftbox=null
+..............\localrightbox=null
+.............\hbox(0.0+0.0)x0.0, direction TLT
+.............\pdfliteral page <lua data reference ...>
+.............\pdfliteral page <lua data reference ...>
+.............\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 F
+.............\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 i
+.............\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 g
+.............\pdfliteral page <lua data reference ...>
+.............\pdfliteral page <lua data reference ...>
+.............\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 -
+.............\pdfliteral page <lua data reference ...>
+.............\pdfliteral page <lua data reference ...>
+.............\discretionary (penalty 50)
+.............\glue(\rightskip) 0.0
+............\penalty 250
+............\glue(\baselineskip) 6.29636
+............\hbox(5.04794+0.12045)x20.84882, direction TLT
+.............\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 u
+.............\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 r
+.............\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 e
+.............\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 :
+.............\TU/NewCMSans10-Regular.otf(0)/m/n/10.95  
+.............\glue(\rightskip) -3.64635
+............\glue(\baselineskip) 5.88025
+............\hbox(7.5993+0.0)x20.84882, direction TLT
+.............\hbox(0.0+0.0)x0.0, direction TLT
+..............\hbox(0.0+0.0)x0.0, shifted -13.6, direction TLT
+...............\pdfliteral page <lua data reference ...>
+...............\pdfliteral page <lua data reference ...>
+...............\pdfdest name{figure.1.slide.1} xyz
+...............\pdfdest name{figure.1.slide.1} xyz
+...............\penalty 10000
+.............\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 A
+.............\TU/NewCMSans10-Regular.otf(0)/m/n/10.95  
+.............\glue(\rightskip) -3.64635
+............\penalty 150
+............\glue(\baselineskip) 7.34756
+............\hbox(6.25244+0.12045)x20.84882, glue set 6.76712fil, direction TLT
+.............\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 c
+.............\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 a
+.............\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 t
+.............\write1{\newlabel{cat1}{{1}{\thepage }{A cat}{figure.1}{}}}
+.............\penalty 10000
+.............\glue(\parfillskip) 0.0 plus 1.0fil
+.............\glue(\rightskip) 0.0
+............\pdfliteral page <lua data reference ...>
+............\pdfliteral page <lua data reference ...>
+............\pdfcolorstack 0 pop
+............\glue 7.0
+..........\glue(\spaceskip) 3.64635 plus 1.82318 minus 1.21545
+..........\glue 10.95
+..........\vbox(7.5993+37.32361)x56.27205, direction TLT
+...........\hbox(7.5993+0.0)x56.27205, direction TLT
+............\glue(\leftskip) 0.0 plus 1.0fil
+............\localpar
+.............\localinterlinepenalty=0
+.............\localbrokenpenalty=0
+.............\localleftbox=null
+.............\localrightbox=null
+............\hbox(0.0+0.0)x0.0, direction TLT
+............\pdfliteral page <lua data reference ...>
+............\pdfliteral page <lua data reference ...>
+............\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 E
+............\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 L
+............\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 E
+............\discretionary (penalty 50)
+.............< \TU/NewCMSans10-Regular.otf(0)/m/n/10.95 -
+............\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 P
+............\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 H
+............\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 A
+............\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 N
+............\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 T
+............\penalty 10000
+............\glue(\parfillskip) 0.0
+............\glue(\rightskip) 0.0 plus 1.0fil
+...........\pdfliteral page <lua data reference ...>
+...........\pdfliteral page <lua data reference ...>
+...........\rule(0.0+0.0)x*
+...........\vbox(0.0+37.32361)x56.27205, direction TLT
+............\write1{\@writefile{lof}{\protect \contentsline {figure}{\protect \numberline {2}{\ignorespaces An elephant}}{\thepage }{figure.2}\protected@file@percent }}
+............\pdfcolorstack 0 push {0 g 0 G}
+............\glue 7.0
+............\glue(\parskip) 0.0
+............\glue(\parskip) 0.0
+............\hbox(7.5993+2.2557)x56.27205, glue set 1.86786, direction TLT
+.............\localpar
+..............\localinterlinepenalty=0
+..............\localbrokenpenalty=0
+..............\localleftbox=null
+..............\localrightbox=null
+.............\hbox(0.0+0.0)x0.0, direction TLT
+.............\pdfliteral page <lua data reference ...>
+.............\pdfliteral page <lua data reference ...>
+.............\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 F
+.............\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 i
+.............\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 g
+.............\discretionary (penalty 50)
+..............< \TU/NewCMSans10-Regular.otf(0)/m/n/10.95 -
+.............\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 u
+.............\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 r
+.............\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 e
+.............\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 :
+.............\TU/NewCMSans10-Regular.otf(0)/m/n/10.95  
+.............\glue(\spaceskip) 1.21545 plus 3.64636 minus 0.60773
+.............\penalty 10000
+.............\hbox(0.0+0.0)x0.0, direction TLT
+..............\hbox(0.0+0.0)x0.0, shifted -13.6, direction TLT
+...............\pdfliteral page <lua data reference ...>
+...............\pdfliteral page <lua data reference ...>
+...............\pdfdest name{figure.2.slide.1} xyz
+...............\pdfdest name{figure.2.slide.1} xyz
+...............\penalty 10000
+.............\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 A
+.............\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 n
+.............\TU/NewCMSans10-Regular.otf(0)/m/n/10.95  
+.............\glue(\rightskip) -3.64635
+............\penalty 300
+............\glue(\baselineskip) 3.745
+............\hbox(7.5993+2.1243)x56.27205, glue set 17.72806fil, direction TLT
+.............\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 e
+.............\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 l
+.............\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 e
+.............\discretionary (penalty 50)
+..............< \TU/NewCMSans10-Regular.otf(0)/m/n/10.95 -
+.............\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 p
+.............\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 h
+.............\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 a
+.............\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 n
+.............\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 t
+.............\write1{\newlabel{elephant1}{{2}{\thepage }{An elephant}{figure.2}{}}}
+.............\penalty 10000
+.............\glue(\parfillskip) 0.0 plus 1.0fil
+.............\glue(\rightskip) 0.0
+............\pdfliteral page <lua data reference ...>
+............\pdfliteral page <lua data reference ...>
+............\pdfcolorstack 0 pop
+............\glue 7.0
+..........\penalty 10000
+..........\glue(\parfillskip) 0.0 plus 1.0fil
+..........\glue(\rightskip) 0.0 plus 1.0fil
+.........\write1{\@writefile{lof}{\protect \contentsline {figure}{\protect \numberline {3}{\ignorespaces Two animals}}{\thepage }{figure.3}\protected@file@percent }}
+.........\pdfcolorstack 0 push {0 g 0 G}
+.........\glue 7.0
+.........\glue(\lineskip) 1.0
+.........\hbox(7.5993+2.2557)x448.92128, glue set 177.63297fil, direction TLT
+..........\glue 0.0 plus 1.0fil
+..........\pdfliteral page <lua data reference ...>
+..........\pdfliteral page <lua data reference ...>
+..........\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 F
+..........\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 i
+..........\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 g
+..........\discretionary (penalty 50)
+...........< \TU/NewCMSans10-Regular.otf(0)/m/n/10.95 -
+..........\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 u
+..........\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 r
+..........\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 e
+..........\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 :
+..........\TU/NewCMSans10-Regular.otf(0)/m/n/10.95  
+..........\glue(\spaceskip) 1.21545 plus 3.64636 minus 0.60773
+..........\penalty 10000
+..........\hbox(0.0+0.0)x0.0, direction TLT
+...........\hbox(0.0+0.0)x0.0, shifted -13.6, direction TLT
+............\pdfliteral page <lua data reference ...>
+............\pdfliteral page <lua data reference ...>
+............\pdfdest name{figure.3.slide.1} xyz
+............\pdfdest name{figure.3.slide.1} xyz
+............\penalty 10000
+..........\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 T
+..........\kern-0.90884 (font)
+..........\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 w
+..........\kern-0.3066 (font)
+..........\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 o
+..........\TU/NewCMSans10-Regular.otf(0)/m/n/10.95  
+..........\glue(\spaceskip) 0.0 plus 1.82318 minus 1.21545
+..........\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 a
+..........\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 n
+..........\discretionary (penalty 50)
+...........< \TU/NewCMSans10-Regular.otf(0)/m/n/10.95 -
+..........\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 i
+..........\discretionary (penalty 50)
+...........< \TU/NewCMSans10-Regular.otf(0)/m/n/10.95 -
+..........\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 m
+..........\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 a
+..........\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 l
+..........\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 s
+..........\write1{\newlabel{animals1}{{3}{\thepage }{Two animals}{figure.3}{}}}
+..........\glue 0.0 plus 1.0fil
+.........\pdfliteral page <lua data reference ...>
+.........\pdfliteral page <lua data reference ...>
+.........\pdfcolorstack 0 pop
+.........\glue 7.0
+.........\glue -7.0
+.........\glue 7.0
+.........\glue -9.2557
+.........\penalty 0
+.........\glue 2.2557
+.........\glue 7.0
+.........\glue -7.0
+........\penalty 10000
+........\glue(\parfillskip) 0.0 plus 1.0fil
+........\glue(\rightskip) 0.0 plus 1.0fil
+.......\glue 0.0 plus 0.5fil
+.....\glue 0.0 plus 0.5fil
+....\write1{\new@label@record{frame.1}{{slides}{1}}}
+....\glue 0.0 plus 1.0fil
+....\glue 0.0
+...\pdflinkstate 1
+...\glue(\baselineskip) 17.07164
+...\hbox(0.0+0.0)x448.92128, direction TLT
+....\pdfliteral page <lua data reference ...>
+....\pdfliteral page <lua data reference ...>
+....\pdfcolorstack 0 push {0 g 0 G}
+....\hbox(0.0+0.0)x448.92128, direction TLT
+.....\glue -28.45274
+.....\glue 28.45274
+.....\vbox(0.0+0.0)x448.92128, direction TLT
+......\hbox(0.0+0.0)x448.92128, glue set 448.92126fil, direction TLT
+.......\localpar
+........\localinterlinepenalty=0
+........\localbrokenpenalty=0
+........\localleftbox=null
+........\localrightbox=null
+.......\hbox(0.0+0.0)x0.0, direction TLT
+.......\penalty 10000
+.......\glue(\parfillskip) 0.0 plus 1.0fil
+.......\glue(\rightskip) 0.0
+.....\glue 0.0
+....\pdfcolorstack 0 pop
+...\pdfliteral page <lua data reference ...>
+...\pdfliteral page <lua data reference ...>
+...\pdflinkstate 0
+.\kern0.0
+.\kern0.0
+.\pdfliteral page <lua data reference ...>
+Underfull \hbox (badness 10000) in paragraph at lines ...
+[]\TU/NewCMSans10-Regular.otf(0)/m/n/10 (a)
+\hbox(7.5+2.5)x20.84882, direction TLT
+.\localpar
+..\localinterlinepenalty=0
+..\localbrokenpenalty=0
+..\localleftbox=null
+..\localrightbox=null
+.\hbox(0.0+0.0)x0.0, direction TLT
+.\TU/NewCMSans10-Regular.otf(0)/m/n/10 (
+.\TU/NewCMSans10-Regular.otf(0)/m/n/10 a
+.\TU/NewCMSans10-Regular.otf(0)/m/n/10 )
+.\glue(\rightskip) 0.0
+Underfull \hbox (badness 10000) in paragraph at lines ...
+|[]\TU/NewCMSans10-Regular.otf(0)/m/n/10 A
+\hbox(8.39996+0.0)x20.84882, direction TLT
+.\rule(8.39996+*)x0.0
+.\penalty 10000
+.\glue 0.0
+.\penalty 10000
+.\hbox(0.0+0.0)x0.0, direction TLT
+..\hbox(0.0+0.0)x0.0, shifted -12.0, direction TLT
+...\pdfdest name{subfigure.3.1} xyz
+...\pdfdest name{subfigure.3.1} xyz
+...\penalty 10000
+.\TU/NewCMSans10-Regular.otf(0)/m/n/10 A
+.\glue(\rightskip) 0.0
+Underfull \hbox (badness 2884) in paragraph at lines ...
+[]\TU/NewCMSans10-Regular.otf(0)/m/n/10 (b) |[]An ele-
+\hbox(8.39996+2.5)x56.27205, glue set 3.0697, direction TLT
+.\localpar
+..\localinterlinepenalty=0
+..\localbrokenpenalty=0
+..\localleftbox=null
+..\localrightbox=null
+.\hbox(0.0+0.0)x0.0, direction TLT
+.\TU/NewCMSans10-Regular.otf(0)/m/n/10 (
+.\TU/NewCMSans10-Regular.otf(0)/m/n/10 b
+.\TU/NewCMSans10-Regular.otf(0)/m/n/10 )
+.\glue(\spaceskip) 3.33 plus 1.665 minus 1.11
+.\rule(8.39996+*)x0.0
+.\penalty 10000
+.\glue 0.0
+.\penalty 10000
+.\hbox(0.0+0.0)x0.0, direction TLT
+..\hbox(0.0+0.0)x0.0, shifted -12.0, direction TLT
+...\pdfdest name{subfigure.3.2} xyz
+...\pdfdest name{subfigure.3.2} xyz
+...\penalty 10000
+.\TU/NewCMSans10-Regular.otf(0)/m/n/10 A
+.\TU/NewCMSans10-Regular.otf(0)/m/n/10 n
+.\glue(\spaceskip) 3.33 plus 1.665 minus 1.11
+.\TU/NewCMSans10-Regular.otf(0)/m/n/10 e
+.\TU/NewCMSans10-Regular.otf(0)/m/n/10 l
+.\TU/NewCMSans10-Regular.otf(0)/m/n/10 e
+.\TU/NewCMSans10-Regular.otf(0)/m/n/10 -
+.\discretionary (penalty 50)
+.\glue(\rightskip) 0.0
+Package caption Warning: Ambiguous sub-caption(s), use \nextfloat on input line ....
+See the caption package documentation for explanation.
+Package caption Warning: The option `hypcap=true' will be ignored for this
+(caption)                particular \caption on input line ....
+See the caption package documentation for explanation.
+Completed box being shipped out [2]
+\vbox(206.56702+0.0)x405.10403, direction TLT
+.\hbox(0.0+0.0)x0.0, direction TLT
+..\kern-72.26999
+..\vbox(0.0+0.0)x0.0, glue set 72.26999fil, direction TLT
+...\kern-72.26999
+...\pdfliteral page <lua data reference ...>
+...\pdflinkstate -3
+...\hbox(0.0+0.0)x0.0, direction TLT
+....\latelua0{ltx.__pdf.backend_ThisPage_gpush(tex.count["g_shipout_readonly_int"])}
+....\glue 0.0 plus 1.0fil minus 1.0fil
+...\glue 0.0 plus 1.0fil minus 1.0fil
+.\vbox(0.0+0.0)x0.0, glue set 78.96426fil, direction TLT
+..\kern0.0
+..\kern-77.96053
+..\kern-1.00374
+..\hbox(0.0+0.0)x0.0, glue set 44.82098fil, direction TLT
+...\kern0.0
+...\kern-43.81725
+...\kern-1.00374
+...\pdfdest name{page.2} xyz
+...\pdfdest name{page.2} xyz
+...\penalty 10000
+...\glue 0.0 plus 1.0fil minus 1.0fil
+..\glue 0.0 plus 1.0fil minus 1.0fil
+.\glue(\lineskip) 0.0
+.\vbox(206.56702+0.0)x405.10403, direction TLT
+..\glue -77.96053
+..\vbox(284.52754+0.0)x448.92128, shifted -43.81725, direction TLT
+...\vbox(28.45274+0.0)x448.92128, glue set 18.12794fil, direction TLT
+....\glue 0.0 plus 1.0fil
+....\pdflinkstate 1
+....\hbox(10.3248+14.2608)x448.92128, direction TLT
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
+.....\pdfcolorstack 0 push {0 g 0 G}
+.....\hbox(10.3248+14.2608)x448.92128, direction TLT
+......\glue -28.45274
+......\glue 28.45274
+......\vbox(10.3248+14.2608)x448.92128, direction TLT
+.......\pdfcolorstack 0 push {0.2 0.2 0.7 rg 0.2 0.2 0.7 RG}
+.......\glue(\parskip) 0.0
+.......\glue(\parskip) 0.0
+.......\hbox(10.3248+14.2608)x448.92128, direction TLT
+........\localpar
+.........\localinterlinepenalty=0
+.........\localbrokenpenalty=0
+.........\localleftbox=null
+.........\localrightbox=null
+........\vbox(10.3248+14.2608)x448.92128, direction TLT
+.........\glue 0.0
+.........\glue 0.0
+.........\hbox(10.3248+2.2608)x448.92128, direction TLT
+..........\vbox(10.3248+2.2608)x448.92128, direction TLT
+...........\hbox(10.3248+2.2608)x448.92128, glue set 379.26852fil, direction TLT
+............\localpar
+.............\localinterlinepenalty=0
+.............\localbrokenpenalty=0
+.............\localleftbox=null
+.............\localrightbox=null
+............\hbox(0.0+0.0)x0.0, direction TLT
+............\pdfliteral page <lua data reference ...>
+............\pdfliteral page <lua data reference ...>
+............\TU/NewCMSans10-Regular.otf(0)/b/n/14.4 S
+............\TU/NewCMSans10-Regular.otf(0)/b/n/14.4 u
+............\TU/NewCMSans10-Regular.otf(0)/b/n/14.4 b
+............\discretionary (penalty 50)
+.............< \TU/NewCMSans10-Regular.otf(0)/b/n/14.4 -
+.............= \kern0.4176 (font)
+............\TU/NewCMSans10-Regular.otf(0)/b/n/14.4 c
+............\TU/NewCMSans10-Regular.otf(0)/b/n/14.4 a
+............\TU/NewCMSans10-Regular.otf(0)/b/n/14.4 p
+............\discretionary (penalty 50)
+.............< \TU/NewCMSans10-Regular.otf(0)/b/n/14.4 -
+............\TU/NewCMSans10-Regular.otf(0)/b/n/14.4 t
+............\TU/NewCMSans10-Regular.otf(0)/b/n/14.4 i
+............\TU/NewCMSans10-Regular.otf(0)/b/n/14.4 o
+............\TU/NewCMSans10-Regular.otf(0)/b/n/14.4 n
+............\penalty 10000
+............\glue(\parfillskip) 0.0 plus 1.0fil
+............\glue(\rightskip) 0.0
+.........\glue 12.0 plus 4.0 minus 4.0
+.........\glue 0.0
+........\penalty 10000
+........\glue(\parfillskip) 0.0 plus 1.0fil
+........\glue(\rightskip) 0.0
+.......\pdfliteral page <lua data reference ...>
+.......\pdfliteral page <lua data reference ...>
+.......\pdfcolorstack 0 pop
+......\glue 0.0
+......\glue 0.0 plus 1.0fil
+.....\pdfcolorstack 0 pop
+....\pdfliteral page <lua data reference ...>
+....\pdfliteral page <lua data reference ...>
+....\pdflinkstate 0
+...\glue 5.69054
+...\glue(\lineskip) 0.0
+...\vbox(233.31262+0.0)x448.92128, direction TLT
+....\write-{}
+....\glue(\topskip) 0.0
+....\vbox(233.31262+0.0)x448.92128, direction TLT
+.....\glue 0.0 plus 0.5fil
+.....\hbox(233.31262+0.0)x448.92128, direction TLT
+......\vbox(233.31262+0.0)x448.92128, glue set 159.50642fil, direction TLT
+.......\glue 0.0 plus 0.5fil
+.......\hbox(39.64061+34.16559)x448.92128, direction TLT
+........\localpar
+.........\localinterlinepenalty=0
+.........\localbrokenpenalty=0
+.........\localleftbox=null
+.........\localrightbox=null
+........\hbox(0.0+0.0)x0.0, direction TLT
+........\vbox(39.64061+34.16559)x448.92128, direction TLT
+.........\hbox(7.85115+48.10004)x448.92128, glue set 178.60204fil, direction TLT
+..........\localpar
+...........\localinterlinepenalty=0
+...........\localbrokenpenalty=0
+...........\localleftbox=null
+...........\localrightbox=null
+..........\hbox(0.0+0.0)x0.0, direction TLT
+..........\vbox(7.85115+48.10004)x20.84882, direction TLT
+...........\hbox(7.7307+0.12045)x20.84882, direction TLT
+............\glue(\leftskip) 0.0 plus 1.0fil
+............\localpar
+.............\localinterlinepenalty=0
+.............\localbrokenpenalty=0
+.............\localleftbox=null
+.............\localrightbox=null
+............\hbox(0.0+0.0)x0.0, direction TLT
+............\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 C
+............\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 A
+............\kern-0.90884 (font)
+............\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 T
+............\penalty 10000
+............\glue(\parfillskip) 0.0
+............\glue(\rightskip) 0.0 plus 1.0fil
+...........\rule(0.0+0.0)x*
+...........\vbox(0.0+48.10004)x20.84882, direction TLT
+............\pdfcolorstack 0 push {0 g 0 G}
+............\rule(0.0+0.0)x*
+............\glue 6.0
+............\glue(\parskip) 0.0
+............\glue(\parskip) 0.0
+............\hbox(31.5+3.60004)x20.84882, direction TLT
+.............\localpar
+..............\localinterlinepenalty=0
+..............\localbrokenpenalty=0
+..............\localleftbox=null
+..............\localrightbox=null
+.............\hbox(0.0+0.0)x0.0, direction TLT
+.............\glue 0.0
+.............\vbox(31.5+3.60004)x20.84882, direction TLT
+..............\hbox(7.5+2.5)x20.84882, direction TLT
+...............\localpar
+................\localinterlinepenalty=0
+................\localbrokenpenalty=0
+................\localleftbox=null
+................\localrightbox=null
+...............\hbox(0.0+0.0)x0.0, direction TLT
+...............\pdfliteral page <lua data reference ...>
+...............\pdfliteral page <lua data reference ...>
+...............\TU/NewCMSans10-Regular.otf(0)/m/n/10 (
+...............\TU/NewCMSans10-Regular.otf(0)/m/n/10 a
+...............\TU/NewCMSans10-Regular.otf(0)/m/n/10 )
+...............\TU/NewCMSans10-Regular.otf(0)/m/n/10  
+...............\glue(\rightskip) -3.33
+..............\penalty 150
+..............\glue(\baselineskip) 1.10004
+..............\hbox(8.39996+0.0)x20.84882, direction TLT
+...............\rule(8.39996+*)x0.0
+...............\penalty 10000
+...............\glue 0.0
+...............\penalty 10000
+...............\hbox(0.0+0.0)x0.0, direction TLT
+................\hbox(0.0+0.0)x0.0, shifted -12.0, direction TLT
+.................\pdfdest name{subfigure.3.1} xyz
+.................\pdfdest name{subfigure.3.1} xyz
+.................\penalty 10000
+...............\TU/NewCMSans10-Regular.otf(0)/m/n/10 A
+...............\TU/NewCMSans10-Regular.otf(0)/m/n/10  
+...............\glue(\rightskip) -3.33
+..............\penalty 150
+..............\glue(\baselineskip) 6.29
+..............\hbox(5.71+3.60004)x20.84882, glue set 7.98882fil, direction TLT
+...............\TU/NewCMSans10-Regular.otf(0)/m/n/10 c
+...............\TU/NewCMSans10-Regular.otf(0)/m/n/10 a
+...............\TU/NewCMSans10-Regular.otf(0)/m/n/10 t
+...............\write1{\newlabel{cat2}{{3a}{\thepage }{A cat}{subfigure.3.1}{}}}
+...............\write1{\newlabel{sub@cat2}{{a}{\thepage }{A cat}{subfigure.3.1}{}}}
+...............\penalty 10000
+...............\rule(0.0+3.60004)x0.0
+...............\penalty 10000
+...............\glue(\parfillskip) 0.0 plus 1.0fil
+...............\glue(\rightskip) 0.0
+.............\penalty 10000
+.............\glue(\parfillskip) 0.0 plus 1.0fil
+.............\glue(\rightskip) 0.0
+............\pdfliteral page <lua data reference ...>
+............\pdfliteral page <lua data reference ...>
+............\pdfcolorstack 0 pop
+............\glue 7.0
+..........\glue(\spaceskip) 3.64635 plus 1.82318 minus 1.21545
+..........\glue 10.95
+..........\vbox(7.5993+37.0)x56.27205, direction TLT
+...........\hbox(7.5993+0.0)x56.27205, direction TLT
+............\glue(\leftskip) 0.0 plus 1.0fil
+............\localpar
+.............\localinterlinepenalty=0
+.............\localbrokenpenalty=0
+.............\localleftbox=null
+.............\localrightbox=null
+............\hbox(0.0+0.0)x0.0, direction TLT
+............\pdfliteral page <lua data reference ...>
+............\pdfliteral page <lua data reference ...>
+............\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 E
+............\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 L
+............\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 E
+............\discretionary (penalty 50)
+.............< \TU/NewCMSans10-Regular.otf(0)/m/n/10.95 -
+............\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 P
+............\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 H
+............\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 A
+............\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 N
+............\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 T
+............\penalty 10000
+............\glue(\parfillskip) 0.0
+............\glue(\rightskip) 0.0 plus 1.0fil
+...........\pdfliteral page <lua data reference ...>
+...........\pdfliteral page <lua data reference ...>
+...........\rule(0.0+0.0)x*
+...........\vbox(0.0+37.0)x56.27205, direction TLT
+............\pdfcolorstack 0 push {0 g 0 G}
+............\rule(0.0+0.0)x*
+............\glue 6.0
+............\glue(\parskip) 0.0
+............\glue(\parskip) 0.0
+............\hbox(20.39996+3.60004)x56.27205, direction TLT
+.............\localpar
+..............\localinterlinepenalty=0
+..............\localbrokenpenalty=0
+..............\localleftbox=null
+..............\localrightbox=null
+.............\hbox(0.0+0.0)x0.0, direction TLT
+.............\glue 0.0
+.............\vbox(20.39996+3.60004)x56.27205, direction TLT
+..............\hbox(8.39996+2.5)x56.27205, glue set 3.0697, direction TLT
+...............\localpar
+................\localinterlinepenalty=0
+................\localbrokenpenalty=0
+................\localleftbox=null
+................\localrightbox=null
+...............\hbox(0.0+0.0)x0.0, direction TLT
+...............\pdfliteral page <lua data reference ...>
+...............\pdfliteral page <lua data reference ...>
+...............\TU/NewCMSans10-Regular.otf(0)/m/n/10 (
+...............\TU/NewCMSans10-Regular.otf(0)/m/n/10 b
+...............\TU/NewCMSans10-Regular.otf(0)/m/n/10 )
+...............\TU/NewCMSans10-Regular.otf(0)/m/n/10  
+...............\glue(\spaceskip) 0.0 plus 1.665 minus 1.11
+...............\rule(8.39996+*)x0.0
+...............\penalty 10000
+...............\glue 0.0
+...............\penalty 10000
+...............\hbox(0.0+0.0)x0.0, direction TLT
+................\hbox(0.0+0.0)x0.0, shifted -12.0, direction TLT
+.................\pdfdest name{subfigure.3.2} xyz
+.................\pdfdest name{subfigure.3.2} xyz
+.................\penalty 10000
+...............\TU/NewCMSans10-Regular.otf(0)/m/n/10 A
+...............\TU/NewCMSans10-Regular.otf(0)/m/n/10 n
+...............\TU/NewCMSans10-Regular.otf(0)/m/n/10  
+...............\glue(\spaceskip) 0.0 plus 1.665 minus 1.11
+...............\TU/NewCMSans10-Regular.otf(0)/m/n/10 e
+...............\TU/NewCMSans10-Regular.otf(0)/m/n/10 l
+...............\TU/NewCMSans10-Regular.otf(0)/m/n/10 e
+...............\pdfliteral page <lua data reference ...>
+...............\pdfliteral page <lua data reference ...>
+...............\TU/NewCMSans10-Regular.otf(0)/m/n/10 -
+...............\pdfliteral page <lua data reference ...>
+...............\pdfliteral page <lua data reference ...>
+...............\discretionary (penalty 50)
+...............\glue(\rightskip) 0.0
+..............\penalty 400
+..............\glue(\baselineskip) 2.56
+..............\hbox(6.94+3.60004)x56.27205, glue set 32.34206fil, direction TLT
+...............\TU/NewCMSans10-Regular.otf(0)/m/n/10 p
+...............\TU/NewCMSans10-Regular.otf(0)/m/n/10 h
+...............\TU/NewCMSans10-Regular.otf(0)/m/n/10 a
+...............\TU/NewCMSans10-Regular.otf(0)/m/n/10 n
+...............\TU/NewCMSans10-Regular.otf(0)/m/n/10 t
+...............\write1{\newlabel{elephant2}{{3b}{\thepage }{An elephant}{subfigure.3.2}{}}}
+...............\write1{\newlabel{sub@elephant2}{{b}{\thepage }{An elephant}{subfigure.3.2}{}}}
+...............\penalty 10000
+...............\rule(0.0+3.60004)x0.0
+...............\penalty 10000
+...............\glue(\parfillskip) 0.0 plus 1.0fil
+...............\glue(\rightskip) 0.0
+.............\penalty 10000
+.............\glue(\parfillskip) 0.0 plus 1.0fil
+.............\glue(\rightskip) 0.0
+............\pdfliteral page <lua data reference ...>
+............\pdfliteral page <lua data reference ...>
+............\pdfcolorstack 0 pop
+............\glue 7.0
+..........\penalty 10000
+..........\glue(\parfillskip) 0.0 plus 1.0fil
+..........\glue(\rightskip) 0.0 plus 1.0fil
+.........\write1{\@writefile{lof}{\protect \contentsline {figure}{\protect \numberline {4}{\ignorespaces Two animals}}{\thepage }{figure.4}\protected@file@percent }}
+.........\pdfcolorstack 0 push {0 g 0 G}
+.........\glue 7.0
+.........\glue(\lineskip) 1.0
+.........\hbox(7.5993+2.2557)x448.92128, glue set 177.63297fil, direction TLT
+..........\glue 0.0 plus 1.0fil
+..........\pdfliteral page <lua data reference ...>
+..........\pdfliteral page <lua data reference ...>
+..........\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 F
+..........\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 i
+..........\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 g
+..........\discretionary (penalty 50)
+...........< \TU/NewCMSans10-Regular.otf(0)/m/n/10.95 -
+..........\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 u
+..........\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 r
+..........\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 e
+..........\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 :
+..........\TU/NewCMSans10-Regular.otf(0)/m/n/10.95  
+..........\glue(\spaceskip) 1.21545 plus 3.64636 minus 0.60773
+..........\penalty 10000
+..........\hbox(0.0+0.0)x0.0, direction TLT
+...........\hbox(0.0+0.0)x0.0, shifted -13.6, direction TLT
+............\pdfliteral page <lua data reference ...>
+............\pdfliteral page <lua data reference ...>
+............\pdfdest name{figure.4.slide.1} xyz
+............\pdfdest name{figure.4.slide.1} xyz
+............\penalty 10000
+..........\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 T
+..........\kern-0.90884 (font)
+..........\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 w
+..........\kern-0.3066 (font)
+..........\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 o
+..........\TU/NewCMSans10-Regular.otf(0)/m/n/10.95  
+..........\glue(\spaceskip) 0.0 plus 1.82318 minus 1.21545
+..........\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 a
+..........\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 n
+..........\discretionary (penalty 50)
+...........< \TU/NewCMSans10-Regular.otf(0)/m/n/10.95 -
+..........\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 i
+..........\discretionary (penalty 50)
+...........< \TU/NewCMSans10-Regular.otf(0)/m/n/10.95 -
+..........\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 m
+..........\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 a
+..........\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 l
+..........\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 s
+..........\write1{\newlabel{animals2}{{4}{\thepage }{Two animals}{figure.4}{}}}
+..........\glue 0.0 plus 1.0fil
+.........\pdfliteral page <lua data reference ...>
+.........\pdfliteral page <lua data reference ...>
+.........\pdfcolorstack 0 pop
+.........\glue 7.0
+.........\glue -7.0
+.........\glue 7.0
+.........\glue -9.2557
+.........\penalty 0
+.........\glue 2.2557
+.........\glue 7.0
+.........\glue -7.0
+........\penalty 10000
+........\glue(\parfillskip) 0.0 plus 1.0fil
+........\glue(\rightskip) 0.0 plus 1.0fil
+.......\glue 0.0 plus 0.5fil
+.....\glue 0.0 plus 0.5fil
+....\write1{\new@label@record{frame.2}{{slides}{1}}}
+....\glue 0.0 plus 1.0fil
+....\glue 0.0
+...\pdflinkstate 1
+...\glue(\baselineskip) 17.07164
+...\hbox(0.0+0.0)x448.92128, direction TLT
+....\pdfliteral page <lua data reference ...>
+....\pdfliteral page <lua data reference ...>
+....\pdfcolorstack 0 push {0 g 0 G}
+....\hbox(0.0+0.0)x448.92128, direction TLT
+.....\glue -28.45274
+.....\glue 28.45274
+.....\vbox(0.0+0.0)x448.92128, direction TLT
+......\hbox(0.0+0.0)x448.92128, glue set 448.92126fil, direction TLT
+.......\localpar
+........\localinterlinepenalty=0
+........\localbrokenpenalty=0
+........\localleftbox=null
+........\localrightbox=null
+.......\hbox(0.0+0.0)x0.0, direction TLT
+.......\penalty 10000
+.......\glue(\parfillskip) 0.0 plus 1.0fil
+.......\glue(\rightskip) 0.0
+.....\glue 0.0
+....\pdfcolorstack 0 pop
+...\pdfliteral page <lua data reference ...>
+...\pdfliteral page <lua data reference ...>
+...\pdflinkstate 0
+.\kern0.0
+.\kern-206.56702
+.\hbox(0.0+0.0)x0.0, direction TLT
+.\kern206.56702
+.\pdfliteral page <lua data reference ...>
+(ltx-talk-pkg-subcaption.aux)
+MathML statistic
+================
+==> 0 MathML fragments read
+==> 0 different MathML fragments
+==> 0 math fragments found
+==> 0 fitting MathML AF found
+==> 0 MathML AF attached

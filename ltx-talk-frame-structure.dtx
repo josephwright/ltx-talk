@@ -315,8 +315,9 @@
 % \begin{variable}{\c@figure, \thefigure, \c@table, \thetable}
 % \begin{variable}{\figurename, \tableename}
 % \begin{variable}{\fnum@figure, \fnum@table}
-%   The standard variables needed to make captions work (nothing for list
-%   of floats, as at present those are not offered). For the \enquote{number},
+% \begin{variable}{\ext@figure, \ext@table}
+%   The standard variables needed to make captions work; the only thing for list
+%   of floats is currently a file extension. For the \enquote{number},
 %   we currently only show the name: \enquote{floats} in presentations really
 %   should not be numbered.
 %    \begin{macrocode}
@@ -325,8 +326,11 @@
     \tl_set:ce { #1 name } { \text_titlecase_first:n {#1} }
     \tl_new:c { fnum@ #1 }
     \tl_set_eq:cc { fnum@ #1 } { #1 name }
+    \tl_new:c { ext@ #1 }
+    \tl_set:ce { ext@ #1 } { lo \tl_head:n {#1} }
   }
 %    \end{macrocode}
+% \end{variable}
 % \end{variable}
 % \end{variable}
 % \end{variable}

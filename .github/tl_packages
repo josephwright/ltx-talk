@@ -16,6 +16,7 @@ amsfonts
 amsmath
 biblatex
 booktabs
+caption
 colortbl
 csquotes
 ec
@@ -50,6 +51,7 @@ pstricks
 sansmathfonts
 show-pdf-tags
 siunitx
+subcaption
 tcolorbox
 tikzducks
 tikzfill

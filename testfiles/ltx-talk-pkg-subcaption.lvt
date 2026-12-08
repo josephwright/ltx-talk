@@ -1,0 +1,34 @@
+\input{regression-test}
+
+\DocumentMetadata{tagging = draft}
+\documentclass{ltx-talk}
+
+\usepackage{subcaption}
+
+\begin{document}
+
+\START
+
+\showoutput
+
+\begin{frame}
+  \frametitle{Caption}
+  \begin{figure}
+    \captionbox{A cat\label{cat1}}{CAT}
+    \quad
+    \captionbox{An elephant\label{elephant1}}{ELEPHANT}
+    \caption{Two animals\label{animals1}}
+  \end{figure}
+\end{frame}
+
+\begin{frame}
+  \frametitle{Subcaption}
+  \begin{figure}
+    \subcaptionbox{A cat\label{cat2}}{CAT}
+    \quad
+    \subcaptionbox{An elephant\label{elephant2}}{ELEPHANT}
+    \caption{Two animals\label{animals2}}
+  \end{figure}
+\end{frame}
+
+\end{document}
