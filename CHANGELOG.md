@@ -8,6 +8,8 @@ Changelog](https://keepachangelog.com/en/1.0.0/), and this project adheres to
 
 ## [Unreleased]
 
+## [v0.6.16] - 2026-12-08
+
 ### Changed
 
 - Allow loading of `subcaption` package (see issue
@@ -566,7 +568,8 @@ Changelog](https://keepachangelog.com/en/1.0.0/), and this project adheres to
 
 - Initial release
 
-[Unreleased]: https://github.com/josephwright/ltx-talk/compare/v0.6.15...HEAD
+[Unreleased]: https://github.com/josephwright/ltx-talk/compare/v0.6.16...HEAD
+[v0.6.16]: https://github.com/josephwright/ltx-talk/compare/v0.6.15...v0.6.16
 [v0.6.15]: https://github.com/josephwright/ltx-talk/compare/v0.6.14...v0.6.15
 [v0.6.14]: https://github.com/josephwright/ltx-talk/compare/v0.6.13...v0.6.14
 [v0.6.13]: https://github.com/josephwright/ltx-talk/compare/v0.6.12...v0.6.13
