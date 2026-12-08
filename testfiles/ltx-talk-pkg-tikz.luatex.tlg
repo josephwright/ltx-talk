@@ -159,8 +159,8 @@ Completed box being shipped out [1]
 ...........\pdfliteral origin{26.58907 26.8157 35.14975 39.08969 14.54175 32.4568 c }
 ...........\pdfliteral origin{h }
 ...........\pdfliteral origin{f }
-...........\glue(\spaceskip) 0.0
 ...........\pdfcolorstack 0 pop
+...........\glue 0.0
 ...........\pdfliteral origin{Q }
 ...........\glue(\spaceskip) 0.0
 ...........\glue(\spaceskip) 0.0
@@ -175,8 +175,8 @@ Completed box being shipped out [1]
 ...........\pdfliteral origin{h }
 ...........\pdfliteral origin{25.51163 42.51967 m }
 ...........\pdfliteral origin{f }
-...........\glue(\spaceskip) 0.0
 ...........\pdfcolorstack 0 pop
+...........\glue 0.0
 ...........\pdfliteral origin{Q }
 ...........\glue(\spaceskip) 0.0
 ...........\pdfliteral origin{q }
@@ -186,8 +186,8 @@ Completed box being shipped out [1]
 ...........\pdfliteral origin{2.35254 24.09465 7.62512 38.80637 11.50882 41.72597 c }
 ...........\pdfliteral origin{h }
 ...........\pdfliteral origin{f }
-...........\glue(\spaceskip) 0.0
 ...........\pdfcolorstack 0 pop
+...........\glue 0.0
 ...........\pdfliteral origin{Q }
 ...........\glue(\spaceskip) 0.0
 ...........\glue(\spaceskip) 0.0
@@ -202,8 +202,8 @@ Completed box being shipped out [1]
 ...........\pdfliteral origin{h }
 ...........\pdfliteral origin{23.26271 44.85123 m }
 ...........\pdfliteral origin{f }
-...........\glue(\spaceskip) 0.0
 ...........\pdfcolorstack 0 pop
+...........\glue 0.0
 ...........\pdfliteral origin{Q }
 ...........\glue(\spaceskip) 0.0
 ...........\glue(\spaceskip) 0.0
@@ -218,8 +218,8 @@ Completed box being shipped out [1]
 ...........\pdfliteral origin{h }
 ...........\pdfliteral origin{23.96489 44.29414 m }
 ...........\pdfliteral origin{f }
-...........\glue(\spaceskip) 0.0
 ...........\pdfcolorstack 0 pop
+...........\glue 0.0
 ...........\pdfliteral origin{Q }
 ...........\glue(\spaceskip) 0.0
 ...........\glue(\spaceskip) 0.0
@@ -234,8 +234,8 @@ Completed box being shipped out [1]
 ...........\pdfliteral origin{h }
 ...........\pdfliteral origin{15.27158 46.93033 m }
 ...........\pdfliteral origin{f }
-...........\glue(\spaceskip) 0.0
 ...........\pdfcolorstack 0 pop
+...........\glue 0.0
 ...........\pdfliteral origin{Q }
 ...........\glue(\spaceskip) 0.0
 ...........\glue(\spaceskip) 0.0
@@ -250,8 +250,8 @@ Completed box being shipped out [1]
 ...........\pdfliteral origin{h }
 ...........\pdfliteral origin{15.97362 46.37286 m }
 ...........\pdfliteral origin{f }
-...........\glue(\spaceskip) 0.0
 ...........\pdfcolorstack 0 pop
+...........\glue 0.0
 ...........\pdfliteral origin{Q }
 ...........\glue(\spaceskip) 0.0
 ...........\glue(\spaceskip) 0.0
@@ -469,8 +469,8 @@ Completed box being shipped out [2]
 ...........\pdfliteral origin{26.58907 26.8157 35.14975 39.08969 14.54175 32.4568 c }
 ...........\pdfliteral origin{h }
 ...........\pdfliteral origin{f }
-...........\glue(\spaceskip) 0.0
 ...........\pdfcolorstack 0 pop
+...........\glue 0.0
 ...........\pdfliteral origin{Q }
 ...........\glue(\spaceskip) 0.0
 ...........\glue(\spaceskip) 0.0
@@ -485,8 +485,8 @@ Completed box being shipped out [2]
 ...........\pdfliteral origin{h }
 ...........\pdfliteral origin{25.51163 42.51967 m }
 ...........\pdfliteral origin{f }
-...........\glue(\spaceskip) 0.0
 ...........\pdfcolorstack 0 pop
+...........\glue 0.0
 ...........\pdfliteral origin{Q }
 ...........\glue(\spaceskip) 0.0
 ...........\pdfliteral origin{q }
@@ -496,8 +496,8 @@ Completed box being shipped out [2]
 ...........\pdfliteral origin{2.35254 24.09465 7.62512 38.80637 11.50882 41.72597 c }
 ...........\pdfliteral origin{h }
 ...........\pdfliteral origin{f }
-...........\glue(\spaceskip) 0.0
 ...........\pdfcolorstack 0 pop
+...........\glue 0.0
 ...........\pdfliteral origin{Q }
 ...........\glue(\spaceskip) 0.0
 ...........\glue(\spaceskip) 0.0
@@ -512,8 +512,8 @@ Completed box being shipped out [2]
 ...........\pdfliteral origin{h }
 ...........\pdfliteral origin{23.26271 44.85123 m }
 ...........\pdfliteral origin{f }
-...........\glue(\spaceskip) 0.0
 ...........\pdfcolorstack 0 pop
+...........\glue 0.0
 ...........\pdfliteral origin{Q }
 ...........\glue(\spaceskip) 0.0
 ...........\glue(\spaceskip) 0.0
@@ -528,8 +528,8 @@ Completed box being shipped out [2]
 ...........\pdfliteral origin{h }
 ...........\pdfliteral origin{23.96489 44.29414 m }
 ...........\pdfliteral origin{f }
-...........\glue(\spaceskip) 0.0
 ...........\pdfcolorstack 0 pop
+...........\glue 0.0
 ...........\pdfliteral origin{Q }
 ...........\glue(\spaceskip) 0.0
 ...........\glue(\spaceskip) 0.0
@@ -544,8 +544,8 @@ Completed box being shipped out [2]
 ...........\pdfliteral origin{h }
 ...........\pdfliteral origin{15.27158 46.93033 m }
 ...........\pdfliteral origin{f }
-...........\glue(\spaceskip) 0.0
 ...........\pdfcolorstack 0 pop
+...........\glue 0.0
 ...........\pdfliteral origin{Q }
 ...........\glue(\spaceskip) 0.0
 ...........\glue(\spaceskip) 0.0
@@ -560,8 +560,8 @@ Completed box being shipped out [2]
 ...........\pdfliteral origin{h }
 ...........\pdfliteral origin{15.97362 46.37286 m }
 ...........\pdfliteral origin{f }
-...........\glue(\spaceskip) 0.0
 ...........\pdfcolorstack 0 pop
+...........\glue 0.0
 ...........\pdfliteral origin{Q }
 ...........\glue(\spaceskip) 0.0
 ...........\glue(\spaceskip) 0.0
