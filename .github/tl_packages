@@ -16,6 +16,7 @@ amsfonts
 amsmath
 biblatex
 booktabs
+caption
 colortbl
 csquotes
 ec

@@ -41,8 +41,8 @@ Completed box being shipped out [1]
 ......\glue -28.45274
 ......\pdfcolorstack 0 push {0.5 0.5 1 rg 0.5 0.5 1 RG}
 ......\rule(28.45274+5.69054)x505.82677
-......\glue -505.82677
 ......\pdfcolorstack 0 pop
+......\glue -505.82677
 ......\glue 28.45274
 ......\vbox(9.99359+12.144)x448.92128, direction TLT
 .......\pdfcolorstack 0 push {0.2 0.2 0.7 rg 0.2 0.2 0.7 RG}
@@ -212,8 +212,8 @@ Completed box being shipped out [2]
 ......\glue -28.45274
 ......\pdfcolorstack 0 push {0.5 0.5 1 rg 0.5 0.5 1 RG}
 ......\rule(28.45274+5.69054)x505.82677
-......\glue -505.82677
 ......\pdfcolorstack 0 pop
+......\glue -505.82677
 ......\glue 28.45274
 ......\vbox(9.99359+30.144)x448.92128, direction TLT
 .......\pdfcolorstack 0 push {0.2 0.2 0.7 rg 0.2 0.2 0.7 RG}
@@ -407,8 +407,8 @@ Completed box being shipped out [3]
 ......\glue -28.45274
 ......\pdfcolorstack 0 push {0.5 0.5 1 rg 0.5 0.5 1 RG}
 ......\rule(28.45274+5.69054)x505.82677
-......\glue -505.82677
 ......\pdfcolorstack 0 pop
+......\glue -505.82677
 ......\glue 28.45274
 ......\vbox(10.1664+32.2608)x448.92128, direction TLT
 .......\pdfcolorstack 0 push {0.2 0.2 0.7 rg 0.2 0.2 0.7 RG}
@@ -688,8 +688,8 @@ Completed box being shipped out [4]
 ......\glue -28.45274
 ......\pdfcolorstack 0 push {0.5 0.5 1 rg 0.5 0.5 1 RG}
 ......\rule(28.45274+5.69054)x505.82677
-......\glue -505.82677
 ......\pdfcolorstack 0 pop
+......\glue -505.82677
 ......\glue 28.45274
 ......\vbox(9.99359+12.144)x448.92128, direction TLT
 .......\pdfcolorstack 0 push {0.2 0.2 0.7 rg 0.2 0.2 0.7 RG}

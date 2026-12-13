@@ -172,8 +172,8 @@ Completed box being shipped out [2]
 ....\pdfliteral page <lua data reference ...>
 ....\pdfliteral page <lua data reference ...>
 ....\latelua0{ltx.__pdf.backend_ThisPage_gpush(tex.count["g_shipout_readonly_int"])}
-....\glue 0.0 plus 1.0fil minus 1.0fil
 ....\pdfcolorstack 0 pop
+....\glue 0.0 plus 1.0fil minus 1.0fil
 ...\glue 0.0 plus 1.0fil minus 1.0fil
 .\vbox(0.0+0.0)x0.0, glue set 78.96426fil, direction TLT
 ..\kern0.0
@@ -307,8 +307,8 @@ Completed box being shipped out [3]
 ....\pdfliteral page <lua data reference ...>
 ....\pdfliteral page <lua data reference ...>
 ....\latelua0{ltx.__pdf.backend_ThisPage_gpush(tex.count["g_shipout_readonly_int"])}
-....\glue 0.0 plus 1.0fil minus 1.0fil
 ....\pdfcolorstack 0 pop
+....\glue 0.0 plus 1.0fil minus 1.0fil
 ...\glue 0.0 plus 1.0fil minus 1.0fil
 .\vbox(0.0+0.0)x0.0, glue set 78.96426fil, direction TLT
 ..\kern0.0
@@ -445,8 +445,8 @@ Completed box being shipped out [4]
 ....\pdfliteral page <lua data reference ...>
 ....\pdfliteral page <lua data reference ...>
 ....\latelua0{ltx.__pdf.backend_ThisPage_gpush(tex.count["g_shipout_readonly_int"])}
-....\glue 0.0 plus 1.0fil minus 1.0fil
 ....\pdfcolorstack 0 pop
+....\glue 0.0 plus 1.0fil minus 1.0fil
 ...\glue 0.0 plus 1.0fil minus 1.0fil
 .\vbox(0.0+0.0)x0.0, glue set 78.96426fil, direction TLT
 ..\kern0.0
