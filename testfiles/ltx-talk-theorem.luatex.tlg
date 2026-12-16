@@ -113,6 +113,7 @@ Completed box being shipped out [1]
 ........\glue(\spaceskip) 0.0 plus 2.00932 minus 1.33955
 ........\TU/NewCMSans10-Regular.otf(0)/b/n/10.95  
 ........\glue -4.01865
+........\latelua0{}
 ........\pdfliteral page <lua data reference ...>
 ........\pdfliteral page <lua data reference ...>
 ........\TU/NewCMSans10-Regular.otf(0)/b/n/10.95 1
@@ -175,6 +176,7 @@ Completed box being shipped out [1]
 ........\glue(\spaceskip) 0.0 plus 2.00932 minus 1.33955
 ........\TU/NewCMSans10-Regular.otf(0)/b/n/10.95  
 ........\glue -4.01865
+........\latelua0{}
 ........\pdfliteral page <lua data reference ...>
 ........\pdfliteral page <lua data reference ...>
 ........\TU/NewCMSans10-Regular.otf(0)/b/n/10.95 2
