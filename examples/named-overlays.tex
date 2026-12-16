@@ -1,0 +1,23 @@
+\DocumentMetadata{tagging = on, pdfstandard = ua-2}
+
+\documentclass{ltx-talk}
+
+\title{Named overlays}
+
+\begin{document}
+
+\begin{frame}
+  \newcommand\stepAnimals{1}
+  \newcommand\stepPackages{4}
+  Things I find interesting:
+  \begin{itemize}
+    \item<\stepAnimals-> ducks
+    \item<\stepPackages> \texttt{ltx-talk}
+    \item<\inteval{\stepAnimals+1}> dogs
+    \item<\inteval{\stepAnimals+1}-\inteval{\stepAnimals+2}> cats
+    \item<\stepPackages> \texttt{array}
+    \item<\stepPackages> \texttt{amsmath}
+  \end{itemize}
+\end{frame}
+
+\end{document}

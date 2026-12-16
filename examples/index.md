@@ -146,6 +146,16 @@ amount, part-visible content is possible.
 {% include_relative overlay-opacity.tex %}
 ```
 
+### Named overlays
+
+While `ltx-talk` doesn't support named overlays in the sense that you can label
+them via a structured syntax, emulating the concept with user defined macros is
+quite simple.
+
+```latex
+{% include_relative named-overlays.tex %}
+```
+
 ## Verbatim material
 
 ### Verbatim content
