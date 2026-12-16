@@ -8,6 +8,11 @@ Changelog](https://keepachangelog.com/en/1.0.0/), and this project adheres to
 
 ## [Unreleased]
 
+### Fixed
+
+- Definition of `\newblock` (fixes
+  [\#316](https://github.com/josephwright/ltx-talk/issues/316))
+
 ## [v0.6.16] - 2026-12-08
 
 ### Changed

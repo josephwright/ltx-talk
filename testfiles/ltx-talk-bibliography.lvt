@@ -1,0 +1,19 @@
+\input{regression-test}
+
+\DocumentMetadata{tagging = draft}
+\documentclass{ltx-talk}
+
+\begin{document}
+
+\START
+
+\showoutput
+
+\begin{frame}
+  \begin{thebibliography}{1}
+    \bibitem{a} A. Author.
+    \newblock A title.
+  \end{thebibliography}
+\end{frame}
+
+\end{document}
