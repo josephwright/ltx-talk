@@ -8,6 +8,8 @@ Changelog](https://keepachangelog.com/en/1.0.0/), and this project adheres to
 
 ## [Unreleased]
 
+## [v0.6.17] - 2026-12-16
+
 ### Fixed
 
 - Definition of `\newblock` (fixes
@@ -573,7 +575,8 @@ Changelog](https://keepachangelog.com/en/1.0.0/), and this project adheres to
 
 - Initial release
 
-[Unreleased]: https://github.com/josephwright/ltx-talk/compare/v0.6.16...HEAD
+[Unreleased]: https://github.com/josephwright/ltx-talk/compare/v0.6.17...HEAD
+[v0.6.17]: https://github.com/josephwright/ltx-talk/compare/v0.6.16...v0.6.17
 [v0.6.16]: https://github.com/josephwright/ltx-talk/compare/v0.6.15...v0.6.16
 [v0.6.15]: https://github.com/josephwright/ltx-talk/compare/v0.6.14...v0.6.15
 [v0.6.14]: https://github.com/josephwright/ltx-talk/compare/v0.6.13...v0.6.14
