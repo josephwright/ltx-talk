@@ -123,16 +123,6 @@ Completed box being shipped out [1]
 ..........\glue(\rightskip) 0.0
 ........\glue 0.0 plus 1.0fil
 ........\vbox(2.7375+-2.7375)x0.0, direction TLT
-.........\hbox(0.0+0.0)x0.0, direction TLT
-..........\localpar
-...........\localinterlinepenalty=0
-...........\localbrokenpenalty=0
-...........\localleftbox=null
-...........\localrightbox=null
-..........\hbox(0.0+0.0)x0.0, direction TLT
-..........\penalty 10000
-..........\glue(\parfillskip) 0.0 plus 1.0fil
-..........\glue(\rightskip) 0.0 plus 1.0fil
 .......\glue 0.0 plus 0.5fil
 .....\glue 0.0 plus 0.5fil
 ....\pdfliteral page <lua data reference ...>

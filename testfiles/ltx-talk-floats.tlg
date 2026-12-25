@@ -626,13 +626,15 @@ Completed box being shipped out [4]
 ......\pdfliteral page{/Artifact BMC}
 ......\marks4{b-,18,-1,}
 ......\marks4{b+,18,-1,}
-......\vbox(233.31262+0.0)x448.92128, glue set 206.11261fil
+......\vbox(233.31262+0.0)x448.92128, glue set 213.81607fil
 .......\glue 0.0 plus 0.5fil
-.......\hbox(16.2636+10.93642)x448.92128, glue set 89.78975fil
+.......\hbox(12.41187+7.08469)x448.92128, glue set 89.78975fil
 ........\vbox(5.82266+0.49548)x179.56577
+.........\pdfcolorstack 1 push {/opacity0.15 gs}
+.........\glue(\parskip) 0.0
+.........\glue(\parskip) 0.0
 .........\hbox(6.31815+0.0)x179.56577, glue set 81.29675fil
 ..........\hbox(0.0+0.0)x0.0
-..........\pdfcolorstack 1 push {/opacity0.15 gs}
 ..........\T1/lmss/m/n/10.95 t
 ..........\T1/lmss/m/n/10.95 e
 ..........\T1/lmss/m/n/10.95 s
@@ -642,14 +644,12 @@ Completed box being shipped out [4]
 ..........\glue(\parfillskip) 0.0 plus 1.0fil
 ..........\glue(\rightskip) 0.0 plus 1.0fil
 ........\glue 0.0 plus 1.0fil
-........\vbox(16.2636+10.93642)x179.56577
-.........\hbox(0.0+0.0)x179.56577, glue set 179.56577fil
-..........\hbox(0.0+0.0)x0.0
-..........\pdfcolorstack 1 push {/opacity0.15 gs}
-..........\glue(\rightskip) 0.0 plus 1.0fil
-.........\penalty 150
-.........\glue(\baselineskip) 7.70345
+........\vbox(12.41187+7.08469)x179.56577
+.........\pdfcolorstack 1 push {/opacity0.15 gs}
+.........\glue(\parskip) 0.0
+.........\glue(\parskip) 0.0
 .........\hbox(5.89656+0.42159)x179.56577
+..........\hbox(0.0+0.0)x0.0
 ..........\vbox(5.89656+0.42159)x179.56577
 ...........\hbox(6.31815+0.0)x179.56577, glue set 81.29675fil
 ............\hbox(0.0+0.0)x0.0
@@ -663,7 +663,7 @@ Completed box being shipped out [4]
 ...........\penalty 0
 ..........\pdfcolorstack 1 pop
 ..........\glue(\rightskip) 0.0 plus 1.0fil
-.........\penalty 150
+.........\penalty 300
 .........\glue(\baselineskip) 13.17842
 .........\hbox(0.0+0.0)x179.56577, glue set 179.56577fil
 ..........\glue(\rightskip) 0.0 plus 1.0fil
@@ -768,15 +768,17 @@ Completed box being shipped out [5]
 ....\vbox(233.31262+0.0)x448.92128
 .....\glue 0.0 plus 0.5fil
 .....\hbox(233.31262+0.0)x448.92128
-......\vbox(233.31262+0.0)x448.92128, glue set 219.29105fil
+......\vbox(233.31262+0.0)x448.92128, glue set 226.99448fil
 .......\glue 0.0 plus 0.5fil
-.......\hbox(9.67438+4.3472)x448.92128, glue set 89.78975fil
+.......\hbox(5.82266+0.49548)x448.92128, glue set 89.78975fil
 ........\vbox(5.82266+0.49548)x179.56577
+.........\pdfcolorstack 1 push {/opacity1 gs}
+.........\glue(\parskip) 0.0
+.........\glue(\parskip) 0.0
 .........\hbox(6.31815+0.0)x179.56577, glue set 81.29675fil
 ..........\write1{\new@label@record{mcid-21}{{tagabspage}{\__property_code_tagabspage: }{tagmcabs}{21}{tagmcid}{\__property_code_tagmcid: }}}
 ..........\pdfliteral shipout page{/text-block <</MCID \flag_height:n {__tag/mcid}\flag_raise:n {__tag/mcid} >> BDC}
 ..........\hbox(0.0+0.0)x0.0
-..........\pdfcolorstack 1 push {/opacity1 gs}
 ..........\T1/lmss/m/n/10.95 t
 ..........\T1/lmss/m/n/10.95 e
 ..........\T1/lmss/m/n/10.95 s
@@ -791,18 +793,14 @@ Completed box being shipped out [5]
 .........\marks4{e-,21,27,}
 .........\marks4{e+,21,27,}
 ........\glue 0.0 plus 1.0fil
-........\vbox(9.67438+4.3472)x179.56577
-.........\hbox(0.0+0.0)x179.56577, glue set 179.56577fil
+........\vbox(5.82265+0.49547)x179.56577
+.........\pdfcolorstack 1 push {/opacity1 gs}
+.........\glue(\parskip) 0.0
+.........\glue(\parskip) 0.0
+.........\hbox(5.89656+0.42159)x179.56577
 ..........\write1{\new@label@record{mcid-22}{{tagabspage}{\__property_code_tagabspage: }{tagmcabs}{22}{tagmcid}{\__property_code_tagmcid: }}}
 ..........\pdfliteral shipout page{/text-block <</MCID \flag_height:n {__tag/mcid}\flag_raise:n {__tag/mcid} >> BDC}
 ..........\hbox(0.0+0.0)x0.0
-..........\pdfcolorstack 1 push {/opacity1 gs}
-..........\glue(\rightskip) 0.0 plus 1.0fil
-.........\marks4{b-,22,29,text-block,,,}
-.........\marks4{b+,22,29,text-block,,,}
-.........\penalty 300
-.........\glue(\baselineskip) 7.70345
-.........\hbox(5.89656+0.42159)x179.56577
 ..........\pdfliteral page{EMC}
 ..........\vbox(5.89656+0.42159)x179.56577
 ...........\hbox(6.31815+0.0)x179.56577, glue set 81.29675fil
@@ -829,6 +827,8 @@ Completed box being shipped out [5]
 ..........\penalty 10000
 ..........\glue(\parfillskip) 0.0 plus 1.0fil
 ..........\glue(\rightskip) 0.0 plus 1.0fil
+.........\marks4{b-,22,29,text-block,,,}
+.........\marks4{b+,22,29,text-block,,,}
 .........\marks4{e-,22,29,}
 .........\marks4{e+,22,29,}
 .........\marks4{b-,24,33,text-block,,,}

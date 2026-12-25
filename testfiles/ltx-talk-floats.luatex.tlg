@@ -633,10 +633,15 @@ Completed box being shipped out [4]
 ....\vbox(233.31262+0.0)x448.92128, direction TLT
 .....\glue 0.0 plus 0.5fil
 .....\hbox(233.31262+0.0)x448.92128, direction TLT
-......\vbox(233.31262+0.0)x448.92128, glue set 206.11261fil, direction TLT
+......\vbox(233.31262+0.0)x448.92128, glue set 213.78867fil, direction TLT
 .......\glue 0.0 plus 0.5fil
-.......\hbox(16.33751+10.8625)x448.92128, glue set 89.78975fil, direction TLT
+.......\hbox(12.49948+7.02448)x448.92128, glue set 89.78975fil, direction TLT
 ........\vbox(5.92395+0.44894)x179.56577, direction TLT
+.........\pdfliteral page <lua data reference ...>
+.........\pdfliteral page <lua data reference ...>
+.........\pdfcolorstack 1 push {/opacity0.15 gs}
+.........\glue(\parskip) 0.0
+.........\glue(\parskip) 0.0
 .........\hbox(6.25244+0.12045)x179.56577, glue set 81.30212fil, direction TLT
 ..........\localpar
 ...........\localinterlinepenalty=0
@@ -644,9 +649,6 @@ Completed box being shipped out [4]
 ...........\localleftbox=null
 ...........\localrightbox=null
 ..........\hbox(0.0+0.0)x0.0, direction TLT
-..........\pdfliteral page <lua data reference ...>
-..........\pdfliteral page <lua data reference ...>
-..........\pdfcolorstack 1 push {/opacity0.15 gs}
 ..........\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 t
 ..........\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 e
 ..........\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 s
@@ -656,19 +658,17 @@ Completed box being shipped out [4]
 ..........\glue(\parfillskip) 0.0 plus 1.0fil
 ..........\glue(\rightskip) 0.0 plus 1.0fil
 ........\glue 0.0 plus 1.0fil
-........\vbox(16.33751+10.8625)x179.56577, direction TLT
-.........\hbox(0.0+0.0)x179.56577, glue set 179.56577fil, direction TLT
+........\vbox(12.49948+7.02448)x179.56577, direction TLT
+.........\pdfcolorstack 1 push {/opacity0.15 gs}
+.........\glue(\parskip) 0.0
+.........\glue(\parskip) 0.0
+.........\hbox(5.92395+0.44894)x179.56577, direction TLT
 ..........\localpar
 ...........\localinterlinepenalty=0
 ...........\localbrokenpenalty=0
 ...........\localleftbox=null
 ...........\localrightbox=null
 ..........\hbox(0.0+0.0)x0.0, direction TLT
-..........\pdfcolorstack 1 push {/opacity0.15 gs}
-..........\glue(\rightskip) 0.0 plus 1.0fil
-.........\penalty 150
-.........\glue(\baselineskip) 7.67606
-.........\hbox(5.92395+0.44894)x179.56577, direction TLT
 ..........\vbox(5.92395+0.44894)x179.56577, direction TLT
 ...........\hbox(6.25244+0.12045)x179.56577, glue set 81.30212fil, direction TLT
 ............\localpar
@@ -687,7 +687,7 @@ Completed box being shipped out [4]
 ...........\penalty 0
 ..........\pdfcolorstack 1 pop
 ..........\glue(\rightskip) 0.0 plus 1.0fil
-.........\penalty 150
+.........\penalty 300
 .........\glue(\baselineskip) 13.15106
 .........\hbox(0.0+0.0)x179.56577, glue set 179.56577fil, direction TLT
 ..........\glue(\rightskip) 0.0 plus 1.0fil
@@ -796,10 +796,13 @@ Completed box being shipped out [5]
 ....\vbox(233.31262+0.0)x448.92128, direction TLT
 .....\glue 0.0 plus 0.5fil
 .....\hbox(233.31262+0.0)x448.92128, direction TLT
-......\vbox(233.31262+0.0)x448.92128, glue set 219.26367fil, direction TLT
+......\vbox(233.31262+0.0)x448.92128, glue set 226.93973fil, direction TLT
 .......\glue 0.0 plus 0.5fil
-.......\hbox(9.76198+4.28697)x448.92128, glue set 89.78975fil, direction TLT
+.......\hbox(5.92395+0.44894)x448.92128, glue set 89.78975fil, direction TLT
 ........\vbox(5.92395+0.44894)x179.56577, direction TLT
+.........\pdfcolorstack 1 push {/opacity1 gs}
+.........\glue(\parskip) 0.0
+.........\glue(\parskip) 0.0
 .........\hbox(6.25244+0.12045)x179.56577, glue set 81.30212fil, direction TLT
 ..........\localpar
 ...........\localinterlinepenalty=0
@@ -809,7 +812,6 @@ Completed box being shipped out [5]
 ..........\hbox(0.0+0.0)x0.0, direction TLT
 ..........\pdfliteral page <lua data reference ...>
 ..........\pdfliteral page <lua data reference ...>
-..........\pdfcolorstack 1 push {/opacity1 gs}
 ..........\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 t
 ..........\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 e
 ..........\TU/NewCMSans10-Regular.otf(0)/m/n/10.95 s
@@ -819,21 +821,19 @@ Completed box being shipped out [5]
 ..........\glue(\parfillskip) 0.0 plus 1.0fil
 ..........\glue(\rightskip) 0.0 plus 1.0fil
 ........\glue 0.0 plus 1.0fil
-........\vbox(9.76198+4.28697)x179.56577, direction TLT
-.........\hbox(0.0+0.0)x179.56577, glue set 179.56577fil, direction TLT
+........\vbox(5.92395+0.44894)x179.56577, direction TLT
+.........\pdfliteral page <lua data reference ...>
+.........\pdfliteral page <lua data reference ...>
+.........\pdfcolorstack 1 push {/opacity1 gs}
+.........\glue(\parskip) 0.0
+.........\glue(\parskip) 0.0
+.........\hbox(5.92395+0.44894)x179.56577, direction TLT
 ..........\localpar
 ...........\localinterlinepenalty=0
 ...........\localbrokenpenalty=0
 ...........\localleftbox=null
 ...........\localrightbox=null
 ..........\hbox(0.0+0.0)x0.0, direction TLT
-..........\pdfliteral page <lua data reference ...>
-..........\pdfliteral page <lua data reference ...>
-..........\pdfcolorstack 1 push {/opacity1 gs}
-..........\glue(\rightskip) 0.0 plus 1.0fil
-.........\penalty 300
-.........\glue(\baselineskip) 7.67606
-.........\hbox(5.92395+0.44894)x179.56577, direction TLT
 ..........\vbox(5.92395+0.44894)x179.56577, direction TLT
 ...........\hbox(6.25244+0.12045)x179.56577, glue set 81.30212fil, direction TLT
 ............\localpar

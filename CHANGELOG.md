@@ -8,6 +8,11 @@ Changelog](https://keepachangelog.com/en/1.0.0/), and this project adheres to
 
 ## [Unreleased]
 
+### Changed
+
+- Remove `\leavevmode` from `column` environment (see issue
+  [\#321](https://github.com/josephwright/ltx-talk/issues/321))
+
 ## [v0.6.17] - 2026-12-16
 
 ### Fixed
