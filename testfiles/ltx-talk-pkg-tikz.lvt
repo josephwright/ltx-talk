@@ -29,4 +29,10 @@
   \end{tikzpicture}
 \end{frame}
 
+\begin{frame}
+  \begin{tikzpicture}
+    \node{\color{red}blub};
+  \end{tikzpicture}
+\end{frame}
+
 \end{document}

@@ -18,6 +18,11 @@ Changelog](https://keepachangelog.com/en/1.0.0/), and this project adheres to
 - Remove `\leavevmode` from `column` environment (see issue
   [\#321](https://github.com/josephwright/ltx-talk/issues/321))
 
+### Fixed
+
+- Tweak support for `\color` use in TikZ notes (fixes
+  [\#322](https://github.com/josephwright/ltx-talk/issues/322))
+
 ## [v0.6.17] - 2026-12-16
 
 ### Fixed
